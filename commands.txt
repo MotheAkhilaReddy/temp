@@ -1,0 +1,11 @@
+git init
+git add filename or .
+git commit -m "message"
+#to create branch 
+git branch main
+#to change braches we use
+git checkout branchname
+git remote link
+git push -u origin(name) branch
+#to add codes 
+git merge branchname
